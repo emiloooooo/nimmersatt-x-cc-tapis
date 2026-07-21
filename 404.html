@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nimmersatt × cc-tapis — Artist Booking · Management · Creative Production</title>
+  <meta name="description" content="Nimmersatt × cc-tapis. A Berlin artist management: we represent and build artists, manage their careers, and produce our own projects — for cc-tapis, three rugs become three films." />
+
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <!-- OG / iMessage preview — absolute URLs so iMessage/WhatsApp/etc. render the card. -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Nimmersatt × cc-tapis" />
+  <meta property="og:url" content="https://nimmersatt-x-cc-tapis.surge.sh/" />
+  <meta property="og:title" content="Nimmersatt × cc-tapis — Artist Booking · Management · Creative Production" />
+  <meta property="og:description" content="A Berlin artist management, made with cc-tapis. Three rugs, three films — booked, managed, and produced in-house." />
+  <meta property="og:image" content="https://nimmersatt-x-cc-tapis.surge.sh/assets/og-cc-tapis.jpg" />
+  <meta property="og:image:secure_url" content="https://nimmersatt-x-cc-tapis.surge.sh/assets/og-cc-tapis.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Nimmersatt × cc-tapis pitch cover: Artist Booking, Artist Management, Creative Production" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Nimmersatt × cc-tapis — Artist Booking · Management · Creative Production" />
+  <meta name="twitter:description" content="A Berlin artist management, made with cc-tapis. Three rugs, three films — booked, managed, and produced in-house." />
+  <meta name="twitter:image" content="https://nimmersatt-x-cc-tapis.surge.sh/assets/og-cc-tapis.jpg" />
+  <meta name="twitter:image:alt" content="Nimmersatt × cc-tapis pitch cover" />
+  <meta name="theme-color" content="#ffffff" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Nimmersatt",
+    "url": "https://nimmersatt.fyi",
+    "description": "A Berlin artist management: artist booking, career development, and creative production.",
+    "areaServed": "Berlin, DE",
+    "email": "emiliano@nimmersatt.fyi",
+    "knowsAbout": ["Artist booking", "Artist management", "Creative production", "Music videos", "Fashion film", "VFX", "Brand worlds"]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Rock+3D&family=Martian+Mono:wght@100..800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/pitch.css" />
+  <link rel="stylesheet" href="css/deck.css" />
+  <link rel="stylesheet" href="css/client-cc-tapis.css?v=20260710-mobile-2" />
+  <noscript><style>[data-animate],[data-stagger]>*{opacity:1!important;transform:none!important}.preloader{display:none!important}.scrolly{display:none!important}</style></noscript>
+</head>
+<body class="cc-tapis-pitch">
+
+  <a class="skip-link" href="#top">Skip to content</a>
+  <aside class="client-crown" aria-label="Nimmersatt x cc-tapis navigation">
+    <div class="client-crown__meta">
+      <span>Pitch</span>
+      <a class="client-crown__contact" href="#contact" data-scroll-end>Contact</a>
+      <span>2026</span>
+    </div>
+    <div class="client-crown__brackets" aria-hidden="true">
+      <span>)( )( )( )( )( )( )( )( )( )( )( )( )( )( )( )( )( )( )( )( )( )( )( )(</span>
+      <span>)( )( )( )( )( )( )( )( )( )( )( )( )( )( )( )( )( )( )( )( )( )( )( )(</span>
+    </div>
+    <div class="client-crown__bar">
+      <a class="client-crown__brand" href="#top" aria-label="Nimmersatt x cc-tapis home">nimmersatt x cc-tapis</a>
+    </div>
+  </aside>
+
+  <!-- Preloader — CC-Tapis-specific Nimmersatt artist GIF, encoded as a small
+       h264 video for a fast critical path; poster paints instantly. -->
+  <div class="preloader" id="preloader" title="Tap to enter">
+    <video class="preloader__media" src="assets/cc-tapis/artists-loop.mp4" poster="assets/cc-tapis/artists-loop-poster.jpg"
+           autoplay muted loop playsinline preload="auto" aria-label="Nimmersatt"></video>
+  </div>
+
+  <!-- Header — hidden over the hero, reappears once the hero is scrolled past -->
+  <header class="nav" id="siteHeader">
+    <a class="nav__brand" href="#top" aria-label="Nimmersatt, home">
+      <img class="nav__mark" src="assets/logo.svg" alt="" />
+      <span class="nav__name">Nimmersatt</span>
+    </a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#concepts">Concepts</a>
+      <a href="#roster">Roster</a>
+      <a href="#contact" data-scroll-end>Contact</a>
+    </nav>
+    <button class="nav__toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+      <span class="nav__toggle-bar"></span>
+      <span class="nav__toggle-bar"></span>
+    </button>
+  </header>
+
+  <main id="top" tabindex="-1">
+
+    <!-- Hero — wordmark + tagline first, then the animated mark (the "Raupe")
+         sits between the tagline and the three disciplines. -->
+    <section class="hero shell" id="hero">
+      <h1 class="hero__title display" data-animate>Nimmersatt</h1>
+
+      <p class="hero__sub" data-animate>
+        A Berlin artist management: we <em>represent and build artists</em>, manage
+        their careers, and produce our own projects, for brands and culture
+        that need to feel native, not translated into it.
+      </p>
+
+      <video class="hero__mark" src="assets/cc-tapis/artists-loop.mp4" poster="assets/cc-tapis/artists-loop-poster.jpg"
+             autoplay muted loop playsinline preload="auto" aria-hidden="true" data-animate></video>
+
+      <div class="hero__meta" data-animate>
+        <span class="label">Artist Booking</span>
+        <span class="label">Artist Management</span>
+        <span class="label">Creative Production</span>
+      </div>
+    </section>
+
+    <!-- About / Info — cc-tapis-specific intro (client-approved copy) -->
+    <section class="about section" id="about">
+      <div class="shell">
+        <p class="about__lead" data-animate>
+          <span>At nimmersatt, we believe</span>
+          <span>in a simple truth:</span>
+          <span>you are what you eat.</span>
+        </p>
+        <!-- Full intro — desktop / tablet -->
+        <div class="about__body about__body--full" data-stagger>
+          <p>When we sat down to look at cc-tapis, we knew we couldn't treat this like a traditional campaign. You don't just make rugs; you create pieces that occupy this incredible intersection of meticulous, slow craftsmanship and radical contemporary art. By lifting these new pieces from the floor and treating them as a vertical canvas, we want to completely shift the audience's perspective: this isn't about interior accessorizing anymore, it's about investing in fine art.</p>
+          <p>To honor that shift, we threw out the standard commercial playbook. During our analysis phase, we looked at how these three distinct designs breathe, and we developed three tailored narratives. We are presenting a trilogy of cinematic Arthouse styles, each defined by its own geometric framing, psychological pacing, and deep, tactile textures. It's a custom visual language built exclusively for your world.</p>
+          <p class="about__emailrow"><a class="about__email" href="mailto:emiliano@nimmersatt.fyi">emiliano@nimmersatt.fyi</a><span class="about__emailrole">Account manager</span></p>
+        </div>
+        <!-- Condensed intro — mobile only: same meaning, faster to read -->
+        <div class="about__body about__body--short" data-stagger>
+          <p>We couldn't treat cc-tapis like a traditional campaign. You don't just make rugs; you make pieces at the intersection of slow craftsmanship and radical contemporary art.</p>
+          <p>Lifting them off the floor and treating them as a vertical canvas shifts the whole perspective: not interior accessorizing anymore, but investing in fine art.</p>
+          <p>So we threw out the commercial playbook and built three tailored narratives, a trilogy of cinematic Arthouse styles, one custom visual language for your world.</p>
+          <p class="about__emailrow"><a class="about__email" href="mailto:emiliano@nimmersatt.fyi">emiliano@nimmersatt.fyi</a><span class="about__emailrole">Account manager</span></p>
+        </div>
+        <div class="about__servicesblock" data-animate>
+          <p class="about__serviceslabel">Offered services</p>
+          <ul class="about__services" data-scramble aria-label="What we do">
+            <li>Brand Identity</li><li>Conception &amp; Execution</li><li>Cinematic Storytelling</li>
+            <li>Creative Direction</li><li>Behind the scenes</li><li>Photography</li>
+            <li>Social Content</li><li>Sound + Music</li><li>Animation</li>
+            <li>Illustration</li><li>Sourcing &amp; Scouting</li><li>Motion Design</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Film concepts for cc-tapis — Otto's three treatments, one per Fornasetti
+         wall piece. The small rug plates are client-supplied reference artwork
+         (sent by Otto for this pitch), shown as catalogue plates.
+         Generated concept stills (see cc-tapis-konzept-bilder.md) can later be
+         added per article as assets/work/cc-tapis/still-{bocca,mano,farfalle}.webp -->
+    <section class="concepts section" id="concepts">
+      <div class="shell">
+        <h2 class="manifesto__line" data-animate>Three rugs,<br />three films.</h2>
+        <p class="section__lead" data-animate>Our concepts for the Fornasetti wall pieces: one film per rug, written to be produced in-house.</p>
+
+        <article class="casefeature concept" data-stagger>
+          <p class="casefeature__label">Concept 01 / Bocca · Il Silenzio a Tavola</p>
+          <div class="concept__head">
+            <figure class="concept__rug">
+              <img class="concept__rug-img" data-zoom tabindex="0" role="button" loading="lazy" decoding="async" src="assets/work/cc-tapis/rug-bocca.webp" alt="Bocca · Fornasetti · Reference">
+              <figcaption class="concept__rugcap">Bocca · Fornasetti · Reference</figcaption>
+            </figure>
+            <div class="concept__brief">
+              <h3 class="concept__title">Il Silenzio a Tavola</h3>
+              <p class="concept__style">Chamber piece · Cinematic · Psychological drama · Guadagnino / Sorrentino</p>
+              <p class="concept__premise">A high-society family at dinner. The table is opulent, the room is sterile, and the tension is almost physical. Nobody says a word.</p>
+            </div>
+                      <figure class="concept__rug concept__rug--copy" aria-hidden="true">
+              <video class="concept__rug-img concept__rug-vid" src="assets/cc-tapis/vids/bocca.mp4" poster="assets/cc-tapis/vids/bocca-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Il Silenzio a Tavola reference film"></video>
+              <figcaption class="concept__rugcap">Bocca · Fornasetti · Reference</figcaption>
+            </figure>
+          </div>
+          <div class="conceptstack" aria-label="Il Silenzio a Tavola visual references" data-stack>
+            <div class="conceptstack__deck" role="button" tabindex="0" aria-label="Flip to next reference">
+              <figure class="conceptstack__card" data-num="1"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/mouth/01.jpg" alt="Il Silenzio a Tavola reference 1" /></figure>
+              <figure class="conceptstack__card" data-num="2"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/mouth/02.jpg" alt="Il Silenzio a Tavola reference 2" /></figure>
+              <figure class="conceptstack__card" data-num="3"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/mouth/03.jpg" alt="Il Silenzio a Tavola reference 3" /></figure>
+              <figure class="conceptstack__card" data-num="4"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/mouth/04.jpg" alt="Il Silenzio a Tavola reference 4" /></figure>
+              <figure class="conceptstack__card" data-num="5"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/mouth/05.jpg" alt="Il Silenzio a Tavola reference 5" /></figure>
+              <figure class="conceptstack__card" data-num="6"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/mouth/06.jpg" alt="Il Silenzio a Tavola reference 6" /></figure>
+              <figure class="conceptstack__card" data-num="7"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/mouth/07.jpg" alt="Il Silenzio a Tavola reference 7" /></figure>
+              <figure class="conceptstack__card" data-num="8"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/mouth/08.jpg" alt="Il Silenzio a Tavola reference 8" /></figure>
+              <figure class="conceptstack__card" data-num="9"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/mouth/09.jpg" alt="Il Silenzio a Tavola reference 9" /></figure>
+              <figure class="conceptstack__card" data-num="10"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/mouth/10.jpg" alt="Il Silenzio a Tavola reference 10" /></figure>
+              <figure class="conceptstack__card" data-num="11"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/mouth/11.jpg" alt="Il Silenzio a Tavola reference 11" /></figure>
+              <figure class="conceptstack__card" data-num="12"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/mouth/12.jpg" alt="Il Silenzio a Tavola reference 12" /></figure>
+              <figure class="conceptstack__card" data-num="13"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/mouth/13.jpg" alt="Il Silenzio a Tavola reference 13" /></figure>
+              <figure class="conceptstack__card" data-num="14"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/mouth/14.jpg" alt="Il Silenzio a Tavola reference 14" /></figure>
+              <figure class="conceptstack__card" data-num="15"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/mouth/15.jpg" alt="Il Silenzio a Tavola reference 15" /></figure>
+              <figure class="conceptstack__card" data-num="16"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/mouth/16.jpg" alt="Il Silenzio a Tavola reference 16" /></figure>
+              <figure class="conceptstack__card" data-num="17"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/mouth/17.jpg" alt="Il Silenzio a Tavola reference 17" /></figure>
+              <figure class="conceptstack__card" data-num="18"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/mouth/18.jpg" alt="Il Silenzio a Tavola reference 18" /></figure>
+              <figure class="conceptstack__card" data-num="19"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/mouth/19.jpg" alt="Il Silenzio a Tavola reference 19" /></figure>
+              <figure class="conceptstack__card" data-num="20"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/mouth/20.jpg" alt="Il Silenzio a Tavola reference 20" /></figure>
+              <figure class="conceptstack__card" data-num="21"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/mouth/21.jpg" alt="Il Silenzio a Tavola reference 21" /></figure>
+              <figure class="conceptstack__card" data-num="22"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/mouth/22.jpg" alt="Il Silenzio a Tavola reference 22" /></figure>
+              <figure class="conceptstack__card" data-num="23"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/mouth/23.jpg" alt="Il Silenzio a Tavola reference 23" /></figure>
+              <figure class="conceptstack__card" data-num="24"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/mouth/24.jpg" alt="Il Silenzio a Tavola reference 24" /></figure>
+              <figure class="conceptstack__card" data-num="25"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/mouth/25.jpg" alt="Il Silenzio a Tavola reference 25" /></figure>
+              <figure class="conceptstack__card" data-num="26"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/mouth/26.jpg" alt="Il Silenzio a Tavola reference 26" /></figure>
+              <figure class="conceptstack__card" data-num="27"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/mouth/27.jpg" alt="Il Silenzio a Tavola reference 27" /></figure>
+              <figure class="conceptstack__card" data-num="28"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/mouth/28.jpg" alt="Il Silenzio a Tavola reference 28" /></figure>
+              <figure class="conceptstack__card" data-num="29"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/mouth/29.jpg" alt="Il Silenzio a Tavola reference 29" /></figure>
+              <figure class="conceptstack__card" data-num="30"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/mouth/30.jpg" alt="Il Silenzio a Tavola reference 30" /></figure>
+              <figure class="conceptstack__card" data-num="31"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/mouth/31.jpg" alt="Il Silenzio a Tavola reference 31" /></figure>
+              <figure class="conceptstack__card" data-num="32"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/mouth/32.jpg" alt="Il Silenzio a Tavola reference 32" /></figure>
+              <figure class="conceptstack__card" data-num="33"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/mouth/33.jpg" alt="Il Silenzio a Tavola reference 33" /></figure>
+              <figure class="conceptstack__card" data-num="34"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/mouth/34.jpg" alt="Il Silenzio a Tavola reference 34" /></figure>
+              <figure class="conceptstack__card" data-num="35"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/mouth/35.jpg" alt="Il Silenzio a Tavola reference 35" /></figure>
+              <figure class="conceptstack__card" data-num="36"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/mouth/36.jpg" alt="Il Silenzio a Tavola reference 36" /></figure>
+            </div>
+            <div class="conceptstack__bar">
+              <button class="concept__refsbtn" type="button" data-stack-prev aria-label="Previous reference"><span aria-hidden="true">&#8592;</span></button>
+              <p class="conceptstack__count"><span data-stack-index>01</span> / <span data-stack-total>36</span></p>
+              <button class="concept__refsbtn" type="button" data-stack-next aria-label="Next reference"><span aria-hidden="true">&#8594;</span></button>
+            </div>
+          </div>
+          <div class="conceptbody">
+            <div class="conceptblock"><span class="conceptblock__tag">Ideation</span><p>The rug is no longer a static piece of decor; it becomes an active architectural voyeur. Placed on the vertical plane, &ldquo;The Mouth&rdquo; is the literal and metaphorical speaker for the unspoken tensions within a space, elevating the object into psychological fine art.</p></div>
+            <div class="conceptblock"><span class="conceptblock__tag">Plot</span>
+              <p><span class="conceptblock__sub">Setup</span>A hyper-sterile, opulent dinner table inside a modernist Italian villa. A family sits together, trapped in a cold, heavy silence.</p>
+              <p><span class="conceptblock__sub">Progression</span>The camera moves slowly through the space like an uninvited guest. We catch the micro-interactions: the harsh cutting of food, tense glances, a swallowing throat.</p>
+            </div>
+            <div class="conceptblock"><span class="conceptblock__tag">Reveal</span><p>The camera swings around, revealing the whole scene was watched from the wall. The final frame snaps into place: the lens sat in the woven texture of the <strong>Bocca</strong> tapestry, the silent witness to the family&rsquo;s drama.</p></div>
+            <div class="conceptblock"><span class="conceptblock__tag">Tone of voice</span>
+              <p><span class="conceptblock__sub">Audio identity</span>A calm, clinical, almost detached narrator speaking in quiet Italian or English.</p>
+              <p><span class="conceptblock__sub">Pacing</span>Slow, rhythmic and poetic. The voice-over reads as analytical commentary on human behaviour, weighing everything left unsaid.</p>
+            </div>
+            <div class="conceptblock"><span class="conceptblock__tag">Look and feel</span>
+              <p><span class="conceptblock__sub">Camera &amp; aspect ratio</span>Strict horizontal widescreen (2.39:1 CinemaScope) to stress the cold space between the characters. Static shots and creeping, mechanical dolly zooms.</p>
+              <p><span class="conceptblock__sub">Lighting</span>High-contrast, cinematic chiaroscuro with long, dramatic shadows. Desaturated, muted colours with a rich, velvety texture.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="casefeature concept" data-stagger>
+          <p class="casefeature__label">Concept 02 / Farfalle e Losanghe · Metamorphosis of Order</p>
+          <div class="concept__head">
+            <figure class="concept__rug">
+              <img class="concept__rug-img" data-zoom tabindex="0" role="button" loading="lazy" decoding="async" src="assets/work/cc-tapis/rug-farfalle.webp" alt="Farfalle e Losanghe · Fornasetti · Reference">
+              <figcaption class="concept__rugcap">Farfalle e Losanghe · Fornasetti · Reference</figcaption>
+            </figure>
+            <div class="concept__brief">
+              <h3 class="concept__title">Metamorphosis of Order</h3>
+              <p class="concept__style">Visual essay · Collage cut · Cubism · Wes Anderson &times; avant-garde</p>
+              <p class="concept__premise">A room transforms from strict, almost clinical black-and-white geometry &mdash; the rug&rsquo;s harlequin grid &mdash; into a colour-saturated cubist world.</p>
+            </div>
+                      <figure class="concept__rug concept__rug--copy" aria-hidden="true">
+              <video class="concept__rug-img concept__rug-vid" src="assets/cc-tapis/vids/farfalle.mp4" poster="assets/cc-tapis/vids/farfalle-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Metamorphosis of Order reference film"></video>
+              <figcaption class="concept__rugcap">Farfalle e Losanghe · Fornasetti · Reference</figcaption>
+            </figure>
+          </div>
+          <div class="conceptstack" aria-label="Metamorphosis of Order visual references" data-stack>
+            <div class="conceptstack__deck" role="button" tabindex="0" aria-label="Flip to next reference">
+              <figure class="conceptstack__card" data-num="1"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/butterfly/01.jpg" alt="Metamorphosis of Order reference 1" /></figure>
+              <figure class="conceptstack__card" data-num="2"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/butterfly/02.jpg" alt="Metamorphosis of Order reference 2" /></figure>
+              <figure class="conceptstack__card" data-num="3"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/butterfly/03.jpg" alt="Metamorphosis of Order reference 3" /></figure>
+              <figure class="conceptstack__card" data-num="4"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/butterfly/04.jpg" alt="Metamorphosis of Order reference 4" /></figure>
+              <figure class="conceptstack__card" data-num="5"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/butterfly/05.jpg" alt="Metamorphosis of Order reference 5" /></figure>
+              <figure class="conceptstack__card" data-num="6"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/butterfly/06.jpg" alt="Metamorphosis of Order reference 6" /></figure>
+              <figure class="conceptstack__card" data-num="7"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/butterfly/07.jpg" alt="Metamorphosis of Order reference 7" /></figure>
+              <figure class="conceptstack__card" data-num="8"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/butterfly/08.jpg" alt="Metamorphosis of Order reference 8" /></figure>
+              <figure class="conceptstack__card" data-num="9"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/butterfly/09.jpg" alt="Metamorphosis of Order reference 9" /></figure>
+              <figure class="conceptstack__card" data-num="10"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/butterfly/10.jpg" alt="Metamorphosis of Order reference 10" /></figure>
+              <figure class="conceptstack__card" data-num="12"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/butterfly/12.jpg" alt="Metamorphosis of Order reference 12" /></figure>
+              <figure class="conceptstack__card" data-num="13"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/butterfly/13.jpg" alt="Metamorphosis of Order reference 13" /></figure>
+              <figure class="conceptstack__card" data-num="14"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/butterfly/14.jpg" alt="Metamorphosis of Order reference 14" /></figure>
+              <figure class="conceptstack__card" data-num="15"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/butterfly/15.jpg" alt="Metamorphosis of Order reference 15" /></figure>
+              <figure class="conceptstack__card" data-num="16"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/butterfly/16.jpg" alt="Metamorphosis of Order reference 16" /></figure>
+              <figure class="conceptstack__card" data-num="17"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/butterfly/17.jpg" alt="Metamorphosis of Order reference 17" /></figure>
+              <figure class="conceptstack__card" data-num="18"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/butterfly/18.jpg" alt="Metamorphosis of Order reference 18" /></figure>
+              <figure class="conceptstack__card" data-num="19"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/butterfly/19.jpg" alt="Metamorphosis of Order reference 19" /></figure>
+              <figure class="conceptstack__card" data-num="20"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/butterfly/20.jpg" alt="Metamorphosis of Order reference 20" /></figure>
+              <figure class="conceptstack__card" data-num="21"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/butterfly/21.jpg" alt="Metamorphosis of Order reference 21" /></figure>
+              <figure class="conceptstack__card" data-num="22"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/butterfly/22.jpg" alt="Metamorphosis of Order reference 22" /></figure>
+              <figure class="conceptstack__card" data-num="23"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/butterfly/23.jpg" alt="Metamorphosis of Order reference 23" /></figure>
+              <figure class="conceptstack__card" data-num="24"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/butterfly/24.jpg" alt="Metamorphosis of Order reference 24" /></figure>
+              <figure class="conceptstack__card" data-num="25"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/butterfly/25.jpg" alt="Metamorphosis of Order reference 25" /></figure>
+              <figure class="conceptstack__card" data-num="26"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/butterfly/26.jpg" alt="Metamorphosis of Order reference 26" /></figure>
+              <figure class="conceptstack__card" data-num="27"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/butterfly/27.jpg" alt="Metamorphosis of Order reference 27" /></figure>
+              <figure class="conceptstack__card" data-num="28"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/butterfly/28.jpg" alt="Metamorphosis of Order reference 28" /></figure>
+              <figure class="conceptstack__card" data-num="29"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/butterfly/29.jpg" alt="Metamorphosis of Order reference 29" /></figure>
+              <figure class="conceptstack__card" data-num="30"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/butterfly/30.jpg" alt="Metamorphosis of Order reference 30" /></figure>
+              <figure class="conceptstack__card" data-num="31"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/butterfly/31.jpg" alt="Metamorphosis of Order reference 31" /></figure>
+              <figure class="conceptstack__card" data-num="32"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/butterfly/32.jpg" alt="Metamorphosis of Order reference 32" /></figure>
+              <figure class="conceptstack__card" data-num="33"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/butterfly/33.jpg" alt="Metamorphosis of Order reference 33" /></figure>
+            </div>
+            <div class="conceptstack__bar">
+              <button class="concept__refsbtn" type="button" data-stack-prev aria-label="Previous reference"><span aria-hidden="true">&#8592;</span></button>
+              <p class="conceptstack__count"><span data-stack-index>01</span> / <span data-stack-total>33</span></p>
+              <button class="concept__refsbtn" type="button" data-stack-next aria-label="Next reference"><span aria-hidden="true">&#8594;</span></button>
+            </div>
+          </div>
+          <div class="conceptbody">
+            <div class="conceptblock"><span class="conceptblock__tag">Ideation</span><p>A playful, avant-garde exploration of geometry, optical art and nature. It taps directly into cc-tapis&rsquo; heritage of collaborating with radical graphic artists, challenging the viewer&rsquo;s perception of space by turning a rigid grid into a living, morphing canvas.</p></div>
+            <div class="conceptblock"><span class="conceptblock__tag">Plot</span>
+              <p><span class="conceptblock__sub">Setup</span>A stark, perfectly symmetrical room entirely enveloped in a black-and-white checkerboard pattern.</p>
+              <p><span class="conceptblock__sub">Progression</span>A fast, rhythmic collage sequence alternates the cold, scientific pages of vintage biology encyclopedias with sudden organic movement. Three colourful butterflies break out of the rigid grid, warping and bending the lines of the room.</p>
+            </div>
+            <div class="conceptblock"><span class="conceptblock__tag">Reveal</span><p>The dizzying optical illusion stabilizes. A swift, mechanical pull-out reveals the whole shifting room was a macro view of the hand-woven <strong>Farfalle e Losanghe</strong> rug on a clean gallery wall.</p></div>
+            <div class="conceptblock"><span class="conceptblock__tag">Tone of voice</span>
+              <p><span class="conceptblock__sub">Audio identity</span>A fast, rhythmic or completely silent track, punctuated by abstract, electronic soundscapes.</p>
+              <p><span class="conceptblock__sub">Pacing</span>Energetic, staccato and intellectual. Any voice-over reads rapid-fire, poetic dictionary definitions of &ldquo;Metamorphose&rdquo; and &ldquo;Geometry&rdquo;.</p>
+            </div>
+            <div class="conceptblock"><span class="conceptblock__tag">Look and feel</span>
+              <p><span class="conceptblock__sub">Camera &amp; aspect ratio</span>Strict flat-lay compositions and 1:1 square or 9:16 vertical arrangements that highlight the graphic, poster-like design. Sharp whip-pans and fast match-cuts.</p>
+              <p><span class="conceptblock__sub">Lighting</span>Flat, bright, clinical gallery lighting with no soft shadows. High chromatic intensity, so the black-and-white grid makes the butterflies aggressively pop.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="casefeature concept" data-stagger>
+          <p class="casefeature__label">Concept 03 / Mano con Gioielli · The Anatomy of Creation</p>
+          <div class="concept__head">
+            <figure class="concept__rug">
+              <img class="concept__rug-img" data-zoom tabindex="0" role="button" loading="lazy" decoding="async" src="assets/work/cc-tapis/rug-mano.webp" alt="Mano con Gioielli · Fornasetti · Reference">
+              <figcaption class="concept__rugcap">Mano con Gioielli · Fornasetti · Reference</figcaption>
+            </figure>
+            <div class="concept__brief">
+              <h3 class="concept__title">The Anatomy of Creation</h3>
+              <p class="concept__style">Observational documentary · Haptic · Intimate · Berlin &harr; Milan</p>
+              <p class="concept__premise">A jewellery designer in her real Berlin workshop &mdash; raw material, fire, metal, tools &mdash; set against the soft, textile world of the rug.</p>
+            </div>
+                      <figure class="concept__rug concept__rug--copy" aria-hidden="true">
+              <video class="concept__rug-img concept__rug-vid" src="assets/cc-tapis/vids/mano.mp4" poster="assets/cc-tapis/vids/mano-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="The Anatomy of Creation reference film"></video>
+              <figcaption class="concept__rugcap">Mano con Gioielli · Fornasetti · Reference</figcaption>
+            </figure>
+          </div>
+          <div class="conceptstack" aria-label="The Anatomy of Creation visual references" data-stack>
+            <div class="conceptstack__deck" role="button" tabindex="0" aria-label="Flip to next reference">
+              <figure class="conceptstack__card" data-num="1"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/rings/01.jpg" alt="The Anatomy of Creation reference 1" /></figure>
+              <figure class="conceptstack__card" data-num="2"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/rings/02.jpg" alt="The Anatomy of Creation reference 2" /></figure>
+              <figure class="conceptstack__card" data-num="3"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/rings/03.jpg" alt="The Anatomy of Creation reference 3" /></figure>
+              <figure class="conceptstack__card" data-num="4"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/rings/04.jpg" alt="The Anatomy of Creation reference 4" /></figure>
+              <figure class="conceptstack__card" data-num="5"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/rings/05.jpg" alt="The Anatomy of Creation reference 5" /></figure>
+              <figure class="conceptstack__card" data-num="6"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/rings/06.jpg" alt="The Anatomy of Creation reference 6" /></figure>
+              <figure class="conceptstack__card" data-num="7"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/rings/07.jpg" alt="The Anatomy of Creation reference 7" /></figure>
+              <figure class="conceptstack__card" data-num="8"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/rings/08.jpg" alt="The Anatomy of Creation reference 8" /></figure>
+              <figure class="conceptstack__card" data-num="9"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/rings/09.jpg" alt="The Anatomy of Creation reference 9" /></figure>
+              <figure class="conceptstack__card" data-num="10"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/rings/10.jpg" alt="The Anatomy of Creation reference 10" /></figure>
+              <figure class="conceptstack__card" data-num="11"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/rings/11.jpg" alt="The Anatomy of Creation reference 11" /></figure>
+              <figure class="conceptstack__card" data-num="12"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/rings/12.jpg" alt="The Anatomy of Creation reference 12" /></figure>
+              <figure class="conceptstack__card" data-num="13"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/rings/13.jpg" alt="The Anatomy of Creation reference 13" /></figure>
+              <figure class="conceptstack__card" data-num="14"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/rings/14.jpg" alt="The Anatomy of Creation reference 14" /></figure>
+              <figure class="conceptstack__card" data-num="15"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/rings/15.jpg" alt="The Anatomy of Creation reference 15" /></figure>
+              <figure class="conceptstack__card" data-num="16"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/rings/16.jpg" alt="The Anatomy of Creation reference 16" /></figure>
+              <figure class="conceptstack__card" data-num="17"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/rings/17.jpg" alt="The Anatomy of Creation reference 17" /></figure>
+              <figure class="conceptstack__card" data-num="18"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/rings/18.jpg" alt="The Anatomy of Creation reference 18" /></figure>
+              <figure class="conceptstack__card" data-num="19"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/rings/19.jpg" alt="The Anatomy of Creation reference 19" /></figure>
+              <figure class="conceptstack__card" data-num="20"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/rings/20.jpg" alt="The Anatomy of Creation reference 20" /></figure>
+              <figure class="conceptstack__card" data-num="21"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/rings/21.jpg" alt="The Anatomy of Creation reference 21" /></figure>
+              <figure class="conceptstack__card" data-num="22"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/rings/22.jpg" alt="The Anatomy of Creation reference 22" /></figure>
+              <figure class="conceptstack__card" data-num="23"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/rings/23.jpg" alt="The Anatomy of Creation reference 23" /></figure>
+              <figure class="conceptstack__card" data-num="24"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/rings/24.jpg" alt="The Anatomy of Creation reference 24" /></figure>
+              <figure class="conceptstack__card" data-num="25"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/rings/25.jpg" alt="The Anatomy of Creation reference 25" /></figure>
+              <figure class="conceptstack__card" data-num="26"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/rings/26.jpg" alt="The Anatomy of Creation reference 26" /></figure>
+              <figure class="conceptstack__card" data-num="27"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/rings/27.jpg" alt="The Anatomy of Creation reference 27" /></figure>
+              <figure class="conceptstack__card" data-num="28"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/rings/28.jpg" alt="The Anatomy of Creation reference 28" /></figure>
+              <figure class="conceptstack__card" data-num="29"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/rings/29.jpg" alt="The Anatomy of Creation reference 29" /></figure>
+              <figure class="conceptstack__card" data-num="30"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/rings/30.jpg" alt="The Anatomy of Creation reference 30" /></figure>
+              <figure class="conceptstack__card" data-num="31"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/rings/31.jpg" alt="The Anatomy of Creation reference 31" /></figure>
+              <figure class="conceptstack__card" data-num="32"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/rings/32.jpg" alt="The Anatomy of Creation reference 32" /></figure>
+              <figure class="conceptstack__card" data-num="33"><img loading="lazy" decoding="async" src="assets/work/cc-tapis/refs/rings/33.jpg" alt="The Anatomy of Creation reference 33" /></figure>
+            </div>
+            <div class="conceptstack__bar">
+              <button class="concept__refsbtn" type="button" data-stack-prev aria-label="Previous reference"><span aria-hidden="true">&#8592;</span></button>
+              <p class="conceptstack__count"><span data-stack-index>01</span> / <span data-stack-total>33</span></p>
+              <button class="concept__refsbtn" type="button" data-stack-next aria-label="Next reference"><span aria-hidden="true">&#8594;</span></button>
+            </div>
+          </div>
+          <div class="conceptbody">
+            <div class="conceptblock"><span class="conceptblock__tag">Ideation</span><p>This case bridges international contemporary design with centuries-old craftsmanship. Connecting a Berlin-based female goldsmith with Milanese rug weavers, we tell a universal story about the visceral, human act of creation, and justify the luxury price tag by celebrating uncompromised handcraft.</p></div>
+            <div class="conceptblock"><span class="conceptblock__tag">Plot</span>
+              <p><span class="conceptblock__sub">Setup</span>Inside the raw, industrial workshop of our partner goldsmith in Berlin.</p>
+              <p><span class="conceptblock__sub">Progression</span>We watch her replicate the exact ring depicted on the cc-tapis rug. The narrative stays on her hands and the raw materials: the heat of the fire, the grinding of metal, the tactile focus.</p>
+            </div>
+            <div class="conceptblock"><span class="conceptblock__tag">Reveal</span><p>Seamless macro match-cuts blend the metalwork patterns into the textile weave. The camera pulls back to the finished <strong>Mano</strong> tapestry on the raw concrete wall behind her bench, the ring and the rug merging into one artistic truth.</p></div>
+            <div class="conceptblock"><span class="conceptblock__tag">Tone of voice</span>
+              <p><span class="conceptblock__sub">Audio identity</span>An intimate, authentic monologue by the artisan herself, raw and unscripted Berlin-studio character.</p>
+              <p><span class="conceptblock__sub">Pacing</span>Natural, meditative and grounded. Sound design hyper-focused on the ASMR of the workshop: the hiss of fire, the scraping of metal, heavy breathing.</p>
+            </div>
+            <div class="conceptblock"><span class="conceptblock__tag">Look and feel</span>
+              <p><span class="conceptblock__sub">Camera &amp; aspect ratio</span>A flexible 1.85:1, or native 4:5 / 9:16 grid, letting the macro textures shine across editorial print and social. High-grain digital film with a very shallow, buttery depth of field.</p>
+              <p><span class="conceptblock__sub">Lighting</span>Warm, natural side-lighting, golden hour through studio windows, mixed with the harsh glow of welding sparks and molten gold.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Next steps — agency process after treatment approval -->
+    <section class="proof nextsteps section" id="proof">
+      <div class="shell">
+        <h2 class="manifesto__line" data-animate>Next Steps</h2>
+        <p class="section__lead" data-animate>How we move from treatment into a concrete production path for cc-tapis.</p>
+        <div class="nextsteps__grid" data-stagger>
+          <article class="nextstep">
+            <span class="nextstep__num">01</span>
+            <h3>Log in visuals and confirm</h3>
+            <p>Collect treatment references, lock the visual direction with cc-tapis, and confirm what each film needs to communicate before production starts.</p>
+          </article>
+          <article class="nextstep">
+            <span class="nextstep__num">02</span>
+            <h3>Define timeline and budget</h3>
+            <p>Translate the approved direction into a realistic production calendar, crew scope, deliverables, cost range, and approval rhythm.</p>
+          </article>
+          <article class="nextstep">
+            <span class="nextstep__num">03</span>
+            <h3>Pre-production and scouting</h3>
+            <p>Start location and model scouting, align styling and art direction, and prepare the practical shoot plan for each concept.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Deliverables — the concrete output of the trilogy (the old "By the numbers" slot) -->
+    <section class="proof section" id="deliverables">
+      <div class="shell">
+        <h2 class="manifesto__line" data-animate>What we deliver.</h2>
+        <p class="section__lead" data-animate>The concrete output of the three films, ready to run across film, editorial and social.</p>
+        <div class="proof__grid" data-stagger>
+          <div class="stat">
+            <div class="stat__num">03</div>
+            <p class="stat__label label">Campaign movies</p>
+          </div>
+          <div class="stat">
+            <div class="stat__num">03</div>
+            <p class="stat__label label">Campaign photography</p>
+          </div>
+          <div class="stat">
+            <div class="stat__num">05</div>
+            <p class="stat__label label">Social cutdowns</p>
+          </div>
+          <div class="stat">
+            <div class="stat__num">15</div>
+            <p class="stat__label label">Social pieces</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Roster — every artist foregrounded with their discipline; partners below -->
+    <section class="roster section" id="roster">
+      <div class="shell">
+        <h2 class="manifesto__line" data-animate>The roster.</h2>
+        <p class="roster__lead" data-animate>
+          Teams split by concept, ordered from direction through camera and post.
+          <strong>Tap a name for their reel.</strong>
+        </p>
+
+        <div class="projectteams" data-stagger data-scramble-names>
+          <article class="projectteam">
+            <h3 class="projectteam__title">Rings</h3>
+            <div class="projectteam__crew">
+              <a class="projectperson" data-artist="clara" href="https://nimmersatt.fyi/assets/artists/clara.mp4" target="_blank" rel="noopener noreferrer"><span class="artist__name">Clara</span><span class="artist__role">Direction</span></a>
+              <a class="projectperson" data-artist="leonardo" href="https://nimmersatt.fyi/assets/artists/leonardo.mp4" target="_blank" rel="noopener noreferrer"><span class="artist__name">Leonardo</span><span class="artist__role">Camera</span></a>
+              <a class="projectperson" data-artist="pele" href="https://nimmersatt.fyi/assets/artists/pele.mp4" target="_blank" rel="noopener noreferrer"><span class="artist__name">Pele</span><span class="artist__role">Photography</span></a>
+              <a class="projectperson" data-artist="sebastian" href="https://nimmersatt.fyi/assets/artists/sebastian.mp4" target="_blank" rel="noopener noreferrer"><span class="artist__name">Sebastian</span><span class="artist__role">Edit</span></a>
+            </div>
+          </article>
+          <article class="projectteam">
+            <h3 class="projectteam__title">Butterfly</h3>
+            <div class="projectteam__crew">
+              <a class="projectperson" data-artist="otto" href="https://nimmersatt.fyi/assets/artists/otto.mp4" target="_blank" rel="noopener noreferrer"><span class="artist__name">Otto</span><span class="artist__role">Direction</span></a>
+              <a class="projectperson" data-artist="daniel" href="https://nimmersatt.fyi/assets/artists/daniel.mp4" target="_blank" rel="noopener noreferrer"><span class="artist__name">Daniel</span><span class="artist__role">3D + VFX</span></a>
+              <a class="projectperson" data-artist="rio" href="https://nimmersatt.fyi/assets/artists/rio.mp4" target="_blank" rel="noopener noreferrer"><span class="artist__name">Rio</span><span class="artist__role">VFX + Design</span></a>
+              <a class="projectperson" data-artist="sislej" href="https://nimmersatt.fyi/assets/artists/sislej.mp4" target="_blank" rel="noopener noreferrer"><span class="artist__name">Sislej</span><span class="artist__role">VFX + Design</span></a>
+            </div>
+          </article>
+          <article class="projectteam">
+            <h3 class="projectteam__title">Mouth</h3>
+            <div class="projectteam__crew">
+              <a class="projectperson" data-artist="otto" href="https://nimmersatt.fyi/assets/artists/otto.mp4" target="_blank" rel="noopener noreferrer"><span class="artist__name">Otto</span><span class="artist__role">Direction</span></a>
+              <a class="projectperson" data-artist="leonardo" href="https://nimmersatt.fyi/assets/artists/leonardo.mp4" target="_blank" rel="noopener noreferrer"><span class="artist__name">Leonardo</span><span class="artist__role">Camera</span></a>
+              <a class="projectperson" data-artist="pele" href="https://nimmersatt.fyi/assets/artists/pele.mp4" target="_blank" rel="noopener noreferrer"><span class="artist__name">Pele</span><span class="artist__role">Photography</span></a>
+              <a class="projectperson" data-artist="francis" href="https://nimmersatt.fyi/assets/artists/francis.mp4" target="_blank" rel="noopener noreferrer"><span class="artist__name">Francis</span><span class="artist__role">Edit</span></a>
+            </div>
+          </article>
+        </div>
+
+        <div class="roster__partners" data-animate>
+          <h3 class="roster__subhead">Partner studios</h3>
+          <div class="partners">
+            <a class="partner" href="https://www.instagram.com/studiofuenfeins/" target="_blank" rel="noopener noreferrer"><span class="partner__name">STUDIO51</span><span class="partner__role">Production · Berlin</span></a>
+            <a class="partner" href="https://www.instagram.com/studiounfassbar/" target="_blank" rel="noopener noreferrer"><span class="partner__name">Unfassbar</span><span class="partner__role">Partner · Berlin</span></a>
+            <a class="partner" href="https://www.instagram.com/unityartclub/" target="_blank" rel="noopener noreferrer"><span class="partner__name">Unityartclub</span><span class="partner__role">Styling · Switzerland</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Clients -->
+    <section class="clients section--tight section">
+      <div class="shell">
+        <p class="section__index" data-animate>Selected clients</p>
+        <ul class="clientlist" data-stagger>
+          <li><img loading="lazy" decoding="async" src="assets/clients/ugg.png" alt="UGG" /></li>
+          <li><img loading="lazy" decoding="async" src="assets/clients/nike.svg" alt="Nike" /></li>
+          <li><img loading="lazy" decoding="async" src="assets/clients/ottolinger.webp" alt="Ottolinger" /></li>
+          <li><img loading="lazy" decoding="async" src="assets/clients/marc-o-polo.png" alt="Marc O'Polo" /></li>
+          <li><img loading="lazy" decoding="async" src="assets/clients/birkenstock.png" alt="Birkenstock" /></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Closing / CTA -->
+    <section class="closing section" id="contact">
+      <div class="shell">
+        <h2 class="closing__line closing__line--ascii" data-animate aria-label="Still hungry.">
+          <span class="ascii-art" aria-hidden="true"> ____ _____ ___ _     _
+/ ___|_   _|_ _| |   | |
+\___ \ | |  | || |   | |
+ ___) || |  | || |___| |___
+|____/ |_| |___|_____|_____|
+
+ _   _ _   _ _   _  ____ ______   __
+| | | | | | | \ | |/ ___|  _ \ \ / /
+| |_| | | | |  \| | |  _| |_) \ V /
+|  _  | |_| | |\  | |_| |  _ &lt; | |
+|_| |_|\___/|_| \_|\____|_| \_\|_|</span>
+        </h2>
+        <p class="closing__lead" data-animate>Booking, production, or a half-formed idea, here is where it starts.</p>
+
+        <div class="closing__contacts" data-stagger>
+          <a class="contact" href="mailto:booking@nimmersatt.fyi">
+            <span class="contact__label">Book an artist</span>
+            <span class="contact__mail">booking@nimmersatt.fyi</span>
+          </a>
+          <a class="contact" href="mailto:production@nimmersatt.fyi">
+            <span class="contact__label">Produce something</span>
+            <span class="contact__mail">production@nimmersatt.fyi</span>
+          </a>
+          <a class="contact" href="mailto:emiliano@nimmersatt.fyi">
+            <span class="contact__label">Anything else</span>
+            <span class="contact__mail">emiliano@nimmersatt.fyi</span>
+          </a>
+        </div>
+
+        <div class="closing__foot">
+          <span>Nimmersatt · Berlin</span>
+          <span>Always hungry · Never satisfied</span>
+          <span>© 2026</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Artist reel overlay — opens on our own page and streams each artist's real
+       reel directly from nimmersatt.fyi (only the .mp4 bytes are cross-origin; we
+       never embed their page, so the visitor never leaves this site). -->
+  <div class="reel" id="reel" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="reelName">
+    <div class="reel__backdrop" data-reel-close></div>
+    <div class="reel__card" role="document">
+      <div class="reel__bar">
+        <button class="reel__back" type="button" data-reel-close><span aria-hidden="true">←</span> Back</button>
+        <span class="reel__source">Reel · live from nimmersatt.fyi</span>
+      </div>
+      <div class="reel__stage">
+        <video class="reel__video" playsinline preload="metadata" controls></video>
+        <div class="reel__spinner" aria-hidden="true"></div>
+        <button class="reel__nav reel__nav--prev" type="button" data-reel-prev aria-label="Previous artist"><span aria-hidden="true">←</span></button>
+        <button class="reel__nav reel__nav--next" type="button" data-reel-next aria-label="Next artist"><span aria-hidden="true">→</span></button>
+      </div>
+      <div class="reel__info">
+        <h2 class="reel__name" id="reelName"></h2>
+        <p class="reel__meta"><span class="reel__role"></span><span class="reel__dot" aria-hidden="true"> · </span><span class="reel__based"></span></p>
+        <p class="reel__bio"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Fluid motion layer: smooth-scroll (Lenis) + light parallax (GSAP). -->
+  <script src="js/vendor/gsap.min.js"></script>
+  <script src="js/vendor/ScrollTrigger.min.js"></script>
+  <script src="js/vendor/lenis.min.js"></script>
+  <script src="js/motion.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/reel.js"></script>
+</body>
+</html>
